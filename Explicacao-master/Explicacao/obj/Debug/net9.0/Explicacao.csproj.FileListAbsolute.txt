@@ -1,0 +1,14 @@
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\bin\Debug\net9.0\Explicacao.exe
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\bin\Debug\net9.0\Explicacao.deps.json
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\bin\Debug\net9.0\Explicacao.runtimeconfig.json
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\bin\Debug\net9.0\Explicacao.dll
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\bin\Debug\net9.0\Explicacao.pdb
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\Explicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\Explicacao.AssemblyInfoInputs.cache
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\Explicacao.AssemblyInfo.cs
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\Explicacao.csproj.CoreCompileInputs.cache
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\Explicacao.dll
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\refint\Explicacao.dll
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\Explicacao.pdb
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\Explicacao.genruntimeconfig.cache
+C:\Users\ericc\Desktop\trabalho\Explicacao-master\Explicacao\obj\Debug\net9.0\ref\Explicacao.dll
